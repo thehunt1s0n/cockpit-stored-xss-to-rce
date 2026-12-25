@@ -39,3 +39,14 @@ That score applies to the complete chain in the tested scenario. It should not b
 This write-up is based on my testing notes dated 28 October 2026. It is not an independent verification of the issue against current Cockpit versions.
 
 I have left out working exploit code. Any testing should be limited to systems you own or have permission to assess.
+
+
+### Disclosure & Acknowledgment
+
+An email reporting this vulnerability was sent to the Cockpit developers on October 30, 2026, following the project's [Security Policy](https://github.com/Cockpit-HQ/Cockpit/security).
+
+The issue was subsequently remediated by the developer. However, I was not credited or acknowledged as the vulnerability finder.
+
+Proof:
+
+![Evidence2](evidence/image18.png)
