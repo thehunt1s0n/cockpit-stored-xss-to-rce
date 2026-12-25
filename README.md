@@ -7,7 +7,7 @@ The issue starts with weaknesses in the asset upload checks. By combining those 
 Taken together, these issues could lead to remote code execution under the conditions described in the report.
 
 
-Affected version: [v2.14.1](https://github.com/Cockpit-HQ)
+Affected version: [v2.14.1](https://github.com/Cockpit-HQ/Cockpit)
 
 ## What I found
 
