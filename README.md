@@ -17,11 +17,15 @@ The research covers four related issues:
 
 The main finding is the chain formed by these issues, rather than any one check in isolation.
 
+Affected version: [v2.14.1](https://github.com/Cockpit-HQ)
+
+
 ## Impact
 
 The report describes a scenario where an account with asset-upload permission uploads the crafted file, and a privileged user later opens it. The XSS then runs in that user's browser context. The archive extraction weakness can be reached through the privileged workflow, leading to the reported RCE impact.
 
 The exact impact depends on the application's configuration, the permissions involved, and the privileges of the process handling extraction.
+
 
 ## Repository layout
 
