@@ -1,4 +1,4 @@
-# Cockpit - Stored XSS to RCE
+# Cockpit - Stored XSS via File upload to RCE
 
 This repository contains my notes on a vulnerability chain I found while testing Cockpit.
 
