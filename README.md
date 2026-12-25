@@ -9,6 +9,17 @@ Taken together, these issues could lead to remote code execution under the condi
 
 Affected version: [v2.14.1](https://github.com/Cockpit-HQ/Cockpit)
 
+### Disclosure & Acknowledgment
+
+An email reporting this vulnerability was sent to the Cockpit developers on October 30, 2026, following the project's [Security Policy](https://github.com/Cockpit-HQ/Cockpit/security).
+
+The issue was subsequently remediated by the developer. However, I was not credited or acknowledged as the vulnerability finder.
+
+Proof:
+
+![Evidence2](evidence/image18.png)
+
+
 ## What I found
 
 The research covers four related issues:
@@ -47,12 +58,3 @@ This write-up is based on my testing notes dated 28 October 2026. It is not an i
 I have left out working exploit code. Any testing should be limited to systems you own or have permission to assess.
 
 
-### Disclosure & Acknowledgment
-
-An email reporting this vulnerability was sent to the Cockpit developers on October 30, 2026, following the project's [Security Policy](https://github.com/Cockpit-HQ/Cockpit/security).
-
-The issue was subsequently remediated by the developer. However, I was not credited or acknowledged as the vulnerability finder.
-
-Proof:
-
-![Evidence2](evidence/image18.png)
