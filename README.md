@@ -25,9 +25,7 @@ The exact impact depends on the application's configuration, the permissions inv
 
 ## Repository layout
 
-- `docs/technical-analysis.md` - breakdown of the four issues and how they fit together.
-- `docs/remediation.md` - suggested fixes for each root cause.
-- `docs/assessment-notes.md` - severity discussion and conditions that need to be confirmed.
+- `docs/walkthrough.md` - walkthrough with screenshot placeholders.
 - `evidence/` - place for screenshots that have been cleaned up for public release.
 
 ## Severity
@@ -40,4 +38,4 @@ That score applies to the complete chain in the tested scenario. It should not b
 
 This write-up is based on my testing notes dated 28 October 2026. It is not an independent verification of the issue against current Cockpit versions.
 
-I have left out working exploit code, reverse-shell payloads, credentials, and environment-specific details from this public version. Any testing should be limited to systems you own or have permission to assess.
+I have left out working exploit code. Any testing should be limited to systems you own or have permission to assess.
