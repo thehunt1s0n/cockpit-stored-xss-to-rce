@@ -1,4 +1,4 @@
-# Cockpit — Stored XSS to RCE
+# Cockpit - Stored XSS to RCE
 
 This repository contains my notes on a vulnerability chain I found while testing Cockpit.
 
@@ -10,10 +10,10 @@ Taken together, these issues could lead to remote code execution under the condi
 
 The research covers four related issues:
 
-1. **Incomplete extension denylist (CWE-184)** — some extensions were not covered by the upload filter.
-2. **File type validation bypass (CWE-434)** — the file content could be interpreted differently from what the upload checks expected.
-3. **Stored XSS (CWE-79)** — uploaded content was served in a way that allowed JavaScript to run in the application's origin.
-4. **Insufficient archive validation (CWE-20)** — files extracted from an uploaded archive were not checked in the same way as direct uploads.
+1. **Incomplete extension denylist (CWE-184)** - some extensions were not covered by the upload filter.
+2. **File type validation bypass (CWE-434)** - the file content could be interpreted differently from what the upload checks expected.
+3. **Stored XSS (CWE-79)** - uploaded content was served in a way that allowed JavaScript to run in the application's origin.
+4. **Insufficient archive validation (CWE-20)** - files extracted from an uploaded archive were not checked in the same way as direct uploads.
 
 The main finding is the chain formed by these issues, rather than any one check in isolation.
 
@@ -25,10 +25,10 @@ The exact impact depends on the application's configuration, the permissions inv
 
 ## Repository layout
 
-- `docs/technical-analysis.md` — breakdown of the four issues and how they fit together.
-- `docs/remediation.md` — suggested fixes for each root cause.
-- `docs/assessment-notes.md` — severity discussion and conditions that need to be confirmed.
-- `evidence/` — place for screenshots that have been cleaned up for public release.
+- `docs/technical-analysis.md` - breakdown of the four issues and how they fit together.
+- `docs/remediation.md` - suggested fixes for each root cause.
+- `docs/assessment-notes.md` - severity discussion and conditions that need to be confirmed.
+- `evidence/` - place for screenshots that have been cleaned up for public release.
 
 ## Severity
 
