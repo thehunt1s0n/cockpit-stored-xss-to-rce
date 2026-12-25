@@ -6,6 +6,9 @@ The issue starts with weaknesses in the asset upload checks. By combining those 
 
 Taken together, these issues could lead to remote code execution under the conditions described in the report.
 
+
+Affected version: [v2.14.1](https://github.com/Cockpit-HQ)
+
 ## What I found
 
 The research covers four related issues:
@@ -17,7 +20,6 @@ The research covers four related issues:
 
 The main finding is the chain formed by these issues, rather than any one check in isolation.
 
-Affected version: [v2.14.1](https://github.com/Cockpit-HQ)
 
 
 ## Impact
