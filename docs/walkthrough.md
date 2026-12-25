@@ -254,7 +254,7 @@ uid=0(root) gid=0(root) groups=0(root)
 
 ### Automation script (`exploit.py`)
 
-![exploit.py](../evidence/image12.png)
+![exploit.py](../evidence/image11.png)
 
 
 ### The chain (headline finding)
