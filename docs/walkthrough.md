@@ -231,7 +231,7 @@ The listener catches a root shell again, this time triggered purely by the admin
 
 ### The chain (headline finding)
 
-`#1 + #2 → #3 → (CSRF defeat) → #4 → RCE`
+`Weak File Upload Restrictions → Stored XSS → CSRF → RCE`
 
 | | |
 |---|---|
